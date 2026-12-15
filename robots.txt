@@ -1,0 +1,8 @@
+# KG REBIRTH preview — 검수 기간 전체 수집 차단
+User-agent: *
+Disallow: /
+
+# 실서비스 전환 시 아래로 교체
+# User-agent: *
+# Allow: /
+# Sitemap: https://kgrebirth.com/sitemap.xml
