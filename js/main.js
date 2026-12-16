@@ -119,10 +119,10 @@
         c.classList.toggle('is-on', c === chip);
       });
       doc.querySelectorAll('[data-cert]').forEach(function (el) {
-        var g = el.getAttribute('data-group');
+        var g = el.getAttribute('data-cat');
         el.style.display = (key === 'all' || g === key) ? '' : 'none';
       });
-      doc.querySelectorAll('[data-year-block]').forEach(function (blk) {
+      doc.querySelectorAll('[data-cat-block]').forEach(function (blk) {
         var vis = [].slice.call(blk.querySelectorAll('[data-cert]')).some(function (el) {
           return el.style.display !== 'none';
         });
@@ -174,6 +174,7 @@
       var list = (window.KG_LB && window.KG_LB[group]) || [];
       if (!list.length) return;
       e.preventDefault();
+      lb.classList.toggle('lb--zoom', group === 'detail');
       open(list, parseInt(trigger.getAttribute('data-lb-index'), 10) || 0);
     });
 
